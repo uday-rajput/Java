@@ -1,6 +1,5 @@
 
-
-   class scope {
+class scope {
 
     String name = "Uday";       // Instance variable
     static String college = "IPS Academy"; // Static variable

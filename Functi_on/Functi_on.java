@@ -10,8 +10,8 @@ public static void main(String[] args) {
     //   sayHello("uday"); // by Arguments
     // sum(0, 0);
 
-    char x = sayHello("uday");
-    System.out.println(x);
+
+   
 
  }
 
