@@ -2,7 +2,7 @@ package oops;
 
 public class oops {
     public static void main(String[] args) {
-        Student s1 = new Student();
+        Student s1 = new Student(); // this is we called "object" 
         Student s2 = new Student();
 
         s1.Name = "uday";
@@ -25,8 +25,8 @@ public class oops {
     }
 }
 
-class Student {
-    String Name ;
+class Student { 
+    String Name ; //informatin/data/charactorstics --> aslo we known as //"instance variables" these all are the part of the object 
     int RollNo ;
     int Age ;
     String Collage;
@@ -35,7 +35,7 @@ class Student {
         System.out.println("Attendence of "+ Name + "Marked");
     }
     
-    void print(){
+    void print(){ // behaviors --> function -->"instance method"
         System.out.println(Name + RollNo + Age + Collage);
     }
 }
